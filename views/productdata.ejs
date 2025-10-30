@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <%-include('cdn.ejs')%>
+</head>
+
+<body>
+
+
+    <h1 class="p-4 bg-dark mb-3 text-center text-light">Product Details</h1>
+
+    <table class="table table-responsive table-striped table-hover  ">
+        <thead>
+            <tr>
+                <th>SR No</th>
+                <th>Product ID</th>
+                <th>Product Name</th>
+                <th>Product Price</th>
+                <th>Product CAtegory</th>
+                <th>Product Manf. Date</th>
+                <th>Product Description</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <%data.map((val,index)=>{ %>
+
+                <tr>
+                    <td><%-index+1%></td>
+                    <td><%-val.productId%></td>
+                    <td><%-val.productName%></td>
+                    <td><%-val.category%></td>
+                    <td><%-val.price%></td>
+                    <td><%-val.manufactureDate%></td>
+                    <td><%-val.description%></td>
+                </tr>
+
+
+
+                <% })%>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>
